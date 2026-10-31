@@ -1,1 +1,1 @@
-Welcome to the OTStudio-PC wiki!
+Wiki is currently part of <> Code.  It will download with the full source zip file.
